@@ -1,26 +1,11 @@
 # Wiggle Room Hypothesis
 
-This is a placeholder repository.
+This repository is the designated location for code accompanying the Wiggle Room Hypothesis project.
 
-The code for this project is currently held in a **private** repository while the
-work is being prepared for submission to a peer-reviewed venue. We are keeping
-the implementation closed until publication to avoid being scooped. The full
-code, configurations, and materials needed to reproduce the experiments will be
-released here upon acceptance.
+The implementation is complete and maintained in a private repository. For the time being, the source code is being kept private while we assess the project's next steps, which may include preparing it for academic publication. To protect the underlying ideas during this stage, the implementation is not being made public.
 
-## For project graders / reviewers
+Any future public release will be posted here.
 
-If you arrived at this URL from a student project report that cites this
-repository, you are at the right place — the implementation exists and is under
-active development, it is simply not yet public.
+## For project graders and reviewers
 
-If you need access in order to evaluate student contributions, please get in
-touch and access to the private repository can be granted on request.
-
-**Contact:** Danilo Goede — danilogoede@gmail.com
-
-## Status
-
-- **Now:** private development, manuscript in preparation.
-- **On publication:** public release of code, configs, and reproducibility
-  materials at this URL.
+If you have arrived here as a student or TA from the FoMo course and need to access or verify the code for grading or evaluation, the codebase is available on request. Please contact d.degoede@uva.nl to arrange private access. We are happy to grant reviewers read access so the implementation can be assessed in full.
